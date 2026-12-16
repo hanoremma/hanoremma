@@ -24,12 +24,12 @@
 name: Emma
 education: Informatics @ AMIKOM Yogyakarta
 passion: [Computer Science, Digital Art, Sharing What I Learn]
-currently_learning: Flutter — building a Dice App 🎲
+currently_learning: AI 🤖
 fun_fact: Self-taught artist who codes by day and draws by night 🌙
 ```
 
 - 👩‍💻 A student focused on studying and sharing what I do in **computer science**
-- 💜 Currently studying **Informatics** at **AMIKOM Yogyakarta**
+- 💜 Currently studying **Informatics**
 - 👀 Self-taught artist — I share my art on [**Instagram**](https://www.instagram.com/emcozyu/) and [**YouTube**](https://www.youtube.com/@emcozyu)
 - 🎲 Currently learning **Flutter** by building a Dice App
 
@@ -62,12 +62,12 @@ fun_fact: Self-taught artist who codes by day and draws by night 🌙
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=hanoremma&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub Stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=hanoremma&theme=tokyonight&hide_border=true&show_icons=true" alt="GitHub Stats"/>
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hanoremma&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=hanoremma&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com/?user=hanoremma&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 
 ---
@@ -76,7 +76,7 @@ fun_fact: Self-taught artist who codes by day and draws by night 🌙
 
 <p align="center">
   <a href="https://open.spotify.com/user/43o8n2w1nvidrx7sv5xnjva1v">
-    <img src="https://spotify-github-profile.vercel.app/api/view?uid=43o8n2w1nvidrx7sv5xnjva1v&cover_image=true&theme=default" alt="Spotify"/>
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=43o8n2w1nvidrx7sv5xnjva1v&cover_image=true&theme=default&show_offline=false&background_color=000000&interchange=false&profanity=false&hide_remaster=false&bar_color_cover=false" alt="Spotify"/>
   </a>
 </p>
 
@@ -87,7 +87,7 @@ fun_fact: Self-taught artist who codes by day and draws by night 🌙
 </p>
 
 <p align="center">
-  <a href="https://visitcount.itsvg.in"><img src="https://visitcount.itsvg.in/api?id=hanoremma&icon=0&color=0" alt="Visitors"/></a>
+  <img src="https://komarev.com/ghpvc/?username=hanoremma&color=a855f7&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
 </p>
 
 <!-- Footer -->
