@@ -1,33 +1,96 @@
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,100:ec4899&height=200&section=header&text=Hi,%20I'm%20Emma!%20👋&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Informatics%20Student%20•%20Self-Taught%20Artist&descAlignY=58&descSize=18" alt="header"/>
+</p>
 
-### Hi, I'm Emma!👋
+<p align="center">
+  <a href="https://github.com/hanoremma">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Computer+Science+Enthusiast+💻;Self-Taught+Digital+Artist+🎨;Learning+Flutter+one+dice+at+a+time+🎲;Art+Commissions+are+OPEN!+✨" alt="Typing SVG" />
+  </a>
+</p>
 
-👩‍💻 Students who are focused on studying and sharing what I do related to computer science<br/>
-💜 Currently studying Informatics at AMIKOM Yogyakarta<br/>
-👀 Self-Taught Artist, I share my art on [Instagram](https://www.instagram.com/emcozyu/) and [YouTube](https://www.youtube.com/@emcozyu)<br/>
-🎨 Art Commission is open if you interested, DM or check on [Carrd](https://emcozyu.carrd.co/)<br/>
-🎲 I’m currently learning Flutter Dice App<br/>
-
-My Skills<br/>
-[![My Skills](https://skillicons.dev/icons?i=cs,py,js)](https://skillicons.dev)<br/>
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/emcozyu/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/halimah-ahmad-nuraini-85281226a/)
-
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=hanoremma&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=hanoremma&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=hanoremma&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<p align="center">
+  <a href="https://www.instagram.com/emcozyu/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="https://www.youtube.com/@emcozyu"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+  <a href="https://emcozyu.carrd.co/"><img src="https://img.shields.io/badge/Carrd-596CAF?style=for-the-badge&logo=carrd&logoColor=white" alt="Carrd"/></a>
+  <a href="https://www.linkedin.com/in/halimah-ahmad-nuraini-85281226a/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=hanoremma&icon=0&color=0)](https://visitcount.itsvg.in)
 
-[![Spotify](https://spotify-github-profile.vercel.app/api/view?uid=43o8n2w1nvidrx7sv5xnjva1v&cover_image=true&theme=default)](https://open.spotify.com/user/43o8n2w1nvidrx7sv5xnjva1v)
+## 💜 About Me
 
+```yaml
+name: Emma
+education: Informatics @ AMIKOM Yogyakarta
+passion: [Computer Science, Digital Art, Sharing What I Learn]
+currently_learning: Flutter — building a Dice App 🎲
+fun_fact: Self-taught artist who codes by day and draws by night 🌙
+```
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- 👩‍💻 A student focused on studying and sharing what I do in **computer science**
+- 💜 Currently studying **Informatics** at **AMIKOM Yogyakarta**
+- 👀 Self-taught artist — I share my art on [**Instagram**](https://www.instagram.com/emcozyu/) and [**YouTube**](https://www.youtube.com/@emcozyu)
+- 🎲 Currently learning **Flutter** by building a Dice App
 
+---
+
+## 🎨 Art Commission — OPEN!
+
+<p align="center">
+  <a href="https://emcozyu.carrd.co/">
+    <img src="https://img.shields.io/badge/✨%20Commission%20Status-OPEN-22c55e?style=for-the-badge" alt="Commission Open"/>
+  </a>
+</p>
+
+<p align="center">
+  Interested in a commission? DM me on <a href="https://www.instagram.com/emcozyu/">Instagram</a> or check the details on my <a href="https://emcozyu.carrd.co/"><b>Carrd</b></a> 💌
+</p>
+
+---
+
+## 🛠️ Skills & Tech Stack
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=cs,py,js,dart,flutter,git,github,vscode&perline=8" alt="My Skills"/>
+  </a>
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=hanoremma&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub Stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hanoremma&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img src="https://nirzak-streak-stats.vercel.app/?user=hanoremma&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</p>
+
+---
+
+## 🎧 Now Playing
+
+<p align="center">
+  <a href="https://open.spotify.com/user/43o8n2w1nvidrx7sv5xnjva1v">
+    <img src="https://spotify-github-profile.vercel.app/api/view?uid=43o8n2w1nvidrx7sv5xnjva1v&cover_image=true&theme=default" alt="Spotify"/>
+  </a>
+</p>
+
+## ✍️ Random Dev Quote
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Dev Quote"/>
+</p>
+
+<p align="center">
+  <a href="https://visitcount.itsvg.in"><img src="https://visitcount.itsvg.in/api?id=hanoremma&icon=0&color=0" alt="Visitors"/></a>
+</p>
+
+<!-- Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,100:ec4899&height=120&section=footer" alt="footer"/>
+</p>
