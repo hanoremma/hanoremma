@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/hanoremma">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Computer+Science+Enthusiast+💻;Self-Taught+Digital+Artist+🎨;Learning+Flutter+one+dice+at+a+time+🎲;Art+Commissions+are+OPEN!+✨" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Computer+Science+Enthusiast+%F0%9F%92%BB;Self-Taught+Digital+Artist+%F0%9F%8E%A8;Learning+Flutter+one+dice+at+a+time+%F0%9F%8E%B2;Art+Commissions+are+OPEN!+%E2%9C%A8" alt="Typing SVG" />
   </a>
 </p>
 
